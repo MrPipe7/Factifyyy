@@ -22,7 +22,7 @@
 | DT-02 | Prueba carga k6 no archivada | Medio | Ejecutar `k6-verify.js.example` antes de `hito3` |
 | DT-03 | README raíz desactualizado (habla de solo local) | Medio | Actualizar README con MPV cloud |
 | DT-04 | E2E HU18 en producción | Medio | Documentar Parcial; RF16 en trazabilidad |
-| DT-05 | Aprobación stakeholder HU17 no en Jira | Medio | Comentario formal en FTY-55 |
+| DT-05 | Aprobación stakeholder HU17 no en Jira | Medio | Cerrado: Aprobado por Germán Burgos y Sebastián Chacana (Periodistas); registrado en FTY-55 y docs |
 | DT-06 | Subtareas Jira documentación abiertas | Bajo | Cerrar o mover a post-hito3 |
 
 ## Plan de mejoras (post-MPV)

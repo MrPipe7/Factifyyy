@@ -45,4 +45,6 @@ IDs enlazados a `docs/trazabilidad.md`. Formato estándar para ampliar.
 | CP-HU17-01 | HU17 | Aceptación | 11 usuarios, 2 noticias c/u, antes/después | Mejora acierto usuario | 63,6 % → 90,9 % |
 | CP-HU17-02 | HU17 | Aceptación | Escala percepción 1–5 | Promedios ≥ 4 en utilidad | 4,27 utilidad |
 
-**Aprobación stakeholder en ticket:** **[COMPLETAR]**
+**Aprobación de stakeholders en tickets:**  
+1. **Germán Burgos Bravo** (Periodista, Coordinador de Comunicaciones en Agencia Bolder) el 2026-11-28 tras probar el flujo integral y revisar el impacto en usuarios (evidencias en `docs/pruebas/evidencia/stakeholder-test-*.jpeg` y Jira FTY-55). Valida rapidez, usabilidad y precisión general, recomendando diseño sobrio tipo Newtral/Fast Check.  
+2. **Sebastián Esteban Chacana Figueroa** (Periodista, Licenciado en Comunicación Social) el 2026-11-29 tras probar historial, fallback de URL, alertas y análisis de afirmaciones (evidencia en `docs/pruebas/evidencia/stakeholder2-test-historial.jpg`). Valida la utilidad de la alerta y la trazabilidad de fuentes, dejando observaciones críticas sobre frases aisladas y la explicabilidad del cruce de información.
