@@ -108,4 +108,4 @@
 | Modelo ML propio (HU19) | **Excluido** | Fuera de tiempo y datos |
 | Transcripción de audio (RF18) | **Excluido** | Sin API gratuita fiable |
 | Porcentaje de confianza numérico | **Excluido** | CAM-05: baja interpretabilidad |
-| Meta “20 % menos intención de compartir” en formulario | **No medido** | El formulario HU17 no incluyó ese ítem |
+| Medición de intención de compartir en formulario | **No medido** | El formulario HU17 se enfocó en acierto y percepción de utilidad |

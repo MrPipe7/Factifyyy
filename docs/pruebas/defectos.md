@@ -8,7 +8,7 @@
 | D-04 | YouTube subtítulos en producción Vercel | Media | HU18, RF16 | Clientes alternativos; mensaje UI | PF-18-prod falla | **Abierto** |
 | D-05 | Sin suite automatizada en CI | Media | RNF-07 | DT-01 en `docs/riesgos.md` | — | Abierto |
 | D-06 | Documentación “Gemini siempre” vs código condicional | Baja | E-02 | Alinear `docs/` y diagramas | Revisión trazabilidad | En corrección |
-| D-07 | Meta HU17 20 % compartir no medible | Baja | HU17 | Declarar no evaluable en informe | — | Cerrado (alcance) |
+| D-07 | Medición longitudinal de intención de compartir no medible en formulario único | Baja | HU17 | Declarar para trabajo futuro en informe | — | Cerrado (alcance) |
 
 ## Deuda técnica vinculada (DT)
 

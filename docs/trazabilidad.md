@@ -18,7 +18,7 @@
 | OE-2 | RF09 | — | HU05 | 1 | CP-05-01 | Manual | `AlertModal` | Aprobado | Sprint 1 |
 | OE-2 | RF15 | — | HU07 | 2 | PF-07a | Integración | **[Pendiente registro]** | Parcial | PR HU07 |
 | OE-2 | RF16 | — | HU18 | 3 | PF-18-prod | E2E | Fallo YouTube prod. | **Parcial** | PR #19–#21 |
-| OE-2, OE-3 | RF07 | Flujo decisión (`modelos/flujo-decision.mmd`) | HU17 | 3 | CP-HU17-01 | Aceptación | CSV formulario + informe | Aprobado medición; **stakeholder pendiente** | FTY-55 |
+| OE-2, OE-3 | RF07 | Flujo decisión (`modelos/flujo-decision.mmd`) | HU17 | 3 | CP-HU17-01 | Aceptación | CSV formulario + informe + evidencias stakeholders (`docs/pruebas/evidencia/stakeholder*.jp*g`) | Aprobado (medición + doble validación stakeholders G. Burgos y S. Chacana) | FTY-55 |
 | OE-4 | RF06 | Flujo decisión | HU16 | 3 | EV-FP-01 | Evaluación | 0 FP Falsa→Confiable | Aprobado | PR #24 |
 | Transversal | RNF-04 | Despliegue | HU06 | 2 | CP-RNF-04-01 | Revisión | `.env.example`, Vercel | Aprobado | Infra HU06 |
 | Transversal | RNF-05 | Datos (`schema.sql`) | HU06, HU16 | 2–3 | CP-RLS-01 | Integración | `supabase/schema.sql` | Aprobado | commit schema |
@@ -28,23 +28,28 @@
 
 ---
 
-## Historias del MPV (resumen)
+## Historias del MPV (resumen de aprobación)
 
-| HU | Título abreviado | Sprint | Jira (FTY) | Resultado | Notas |
+| HU | Título abreviado | Sprint | Jira (FTY) | Aprobación Stakeholder | Estado |
 |---|---|---|---|---|---|
-| HU06 | Infra Vercel + Supabase | 2 | FTY-18 | Aprobado | DDL `supabase/schema.sql` |
-| HU07 | URL → texto | 2 | FTY-19 | Aprobado | |
-| HU08 | Feedback | 2 | FTY-20 | Aprobado | |
-| HU09 | Fact Check + Tavily | 2 | FTY-21 | Aprobado | |
-| HU10 | Historial | 2 | FTY-22 | Aprobado | |
-| HU11 | Tips | 2 | FTY-23 | Aprobado | |
-| HU12 | Refactor capas | 2 | FTY-24 | Aprobado | |
-| HU13 | Dataset 100 casos | 3 | FTY-50 | Aprobado | PR #15 |
-| HU14 | Evaluación local/API | 3 | FTY-52 | Aprobado | PR #16 |
-| HU15 | Matriz confusión | 3 | FTY-53 | Aprobado | PR #17 |
-| HU16 | Precisión + Gemini | 3 | FTY-54 | Aprobado | PR #18, #23–#24 |
-| HU17 | Prueba usuarios | 3 | FTY-55 | **Parcial** (falta registro stakeholder Jira) | n=11 |
-| HU18 | Video subtítulos | 3 | FTY-56 | **Parcial** | Prod. bloqueada |
+| HU01 | Ingreso de texto manual | 1 | FTY-13 | Validado en producción por G. Burgos (28/11) | Aprobado |
+| HU02 | Detección señales y reglas | 1 | FTY-14 | Validado en producción por G. Burgos (28/11) | Aprobado |
+| HU03 | Clasificación 3 niveles | 1 | FTY-15 | Validado en producción por G. Burgos y S. Chacana | Aprobado |
+| HU04 | Explicación del veredicto | 1 | FTY-16 | Validado en producción por G. Burgos (28/11) | Aprobado |
+| HU05 | Alerta preventiva modal | 1 | FTY-17 | Validado en producción por G. Burgos y S. Chacana | Aprobado |
+| HU06 | Infra Vercel + Supabase | 2 | FTY-18 | Despliegue operativo y DDL verificado | Aprobado |
+| HU07 | Análisis por URL (ingreso y fallback) | 2 | FTY-19 | Validado por G. Burgos (análisis) y S. Chacana (fallback manual) | Aprobado |
+| HU08 | Retroalimentación de utilidad | 2 | FTY-20 | Probado en producción por S. Chacana y G. Burgos | Aprobado |
+| HU09 | Fact Check + Tavily (fuentes) | 2 | FTY-21 | Validado por G. Burgos (enlaces Newtral/CNN) y S. Chacana | Aprobado |
+| HU10 | Historial LocalStorage | 2 | FTY-22 | Validado en producción por S. Chacana (captura evidenciada) | Aprobado |
+| HU11 | Consejos educativos | 2 | FTY-23 | Navegación y filtros probados por G. Burgos | Aprobado |
+| HU12 | Refactorización capas | 2 | FTY-24 | Build y arquitectura validada | Aprobado |
+| HU13 | Dataset ampliado | 3 | FTY-50 | Evaluación sobre conjuntos holdout/final | Aprobado |
+| HU14 | Evaluación local/API | 3 | FTY-52 | Scripts ejecutados con APIs | Aprobado |
+| HU15 | Matriz confusión | 3 | FTY-53 | Métricas por clase y macro-F1 | Aprobado |
+| HU16 | Reducción errores (Gemini juez) | 3 | FTY-54 | Exactitud 90 % en no vistos | Aprobado |
+| HU17 | Prueba usuarios y validación | 3 | FTY-55 | Doble aprobación formal por G. Burgos y S. Chacana | Aprobado |
+| HU18 | Video subtítulos | 3 | FTY-56 | Bloqueo YouTube en IP Vercel | **Parcial** |
 
 ---
 
@@ -61,5 +66,5 @@
 ## Controles antes de `hito3`
 
 1. Must sin prueba: cerrar **CP-RNF-01** (carga) o declarar en deuda con motivo.
-2. HU Hecha sin aprobación stakeholder: completar **HU17** en Jira.
+2. HU Hecha sin aprobación stakeholder: **CERRADO** — HU17 aprobada por stakeholders externos Germán Burgos Bravo y Sebastián Chacana Figueroa (Periodistas).
 3. Coherencia código/documentación: Gemini solo si `factCheckResult` (`verificationService.ts` L371).
